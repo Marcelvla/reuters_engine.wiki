@@ -3,7 +3,7 @@ Welcome to the wiki of our Reuters search engine.
 **Authors**
 * Lennart Beekhuis (11344873) 
 * Marcel van de Lagemaat (10886699)
-* Daniël Vink(8======D)
+* Daniël Vink(10675140)
 * Noaki Yousfi (11002298)
 
 **Slides**
